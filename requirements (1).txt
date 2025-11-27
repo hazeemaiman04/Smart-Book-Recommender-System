@@ -1,0 +1,10 @@
+gradio
+plotly
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain-chroma
+pandas
+scikit-learn
+numpy
+dotenv
